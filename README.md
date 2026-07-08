@@ -1,4 +1,4 @@
-# Beeg Downloader (Browser Extension)
+# Beeg Video Downloader (Browser Extension)
 
 > Download supported Beeg videos as MP4 files directly from the browser.
 
@@ -12,7 +12,7 @@ Beeg Downloader is a browser extension for users who want a simpler way to save 
 
 ## Links
 
-- :rocket: Get it here: [Beeg Downloader](https://serp.ly/beeg-downloader)
+- :rocket: Get it here: [Beeg Downloader](https://serp.ly/beeg-downloader?via=github)
 - :new: Latest release: [GitHub Releases](https://github.com/serpapps/beeg-video-downloader/releases/latest)
 - :question: Help center: [SERP Help](https://help.serp.co/en/)
 - :beetle: Report bugs: [GitHub Issues](https://github.com/serpapps/beeg-video-downloader/issues)
@@ -126,7 +126,7 @@ The extension only works on media you can already open and play in your active b
 - No credit card required for the trial
 - Unlimited downloads are available with a paid license
 
-Start here: [https://serp.ly/beeg-downloader](https://serp.ly/beeg-downloader)
+Start here: [https://serp.ly/beeg-downloader?via=github](https://serp.ly/beeg-downloader?via=github)
 
 ## Installation Instructions
 

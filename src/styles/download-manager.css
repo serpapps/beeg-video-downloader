@@ -1,0 +1,10 @@
+/* Basic stylesheet for Beeg Download Manager (parity with PornHub) */
+#beeg-download-manager {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#beeg-download-manager .cancel-download-btn:hover {
+  background-color: var(--bg-darker);
+}
+#downloads-container {
+  scrollbar-width: thin;
+}
